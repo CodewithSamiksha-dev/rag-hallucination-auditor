@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the refund window for annual plans?",
+    "context": "Customers on annual plans may request a full refund within 14 days of purchase. Monthly plans are non-refundable.",
+    "answer": "Annual plans have a 14-day full refund window."
+  },
+  {
+    "question": "Does the company offer phone support?",
+    "context": "Support is available Monday to Friday via email and live chat.",
+    "answer": "Yes, 24/7 phone support is available for all users."
+  },
+  {
+    "question": "What is the maximum file upload size on the starter tier?",
+    "context": "Starter tier users can upload files up to 25 MB per attachment. Team tier supports up to 200 MB.",
+    "answer": "Starter tier allows up to 25 MB per file upload."
+  }
+]
